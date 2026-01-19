@@ -31,14 +31,13 @@
 .affiliation {
   font: var(--font-body);
   color: var(--color-neutral-10);
-  margin: 0 0 var(--space-5) 0;
+  margin: 0 0 var(--space-2) 0;
 }
 
-.ctaButtons {
-  display: flex;
-  gap: var(--space-3);
-  justify-content: center;
-  flex-wrap: wrap;
+.email {
+  font-size: var(--font-size-2);
+  color: var(--color-neutral-11);
+  margin: 0;
 }
 
 .sections {

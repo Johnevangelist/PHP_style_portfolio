@@ -22,53 +22,41 @@ export interface ProfileData {
 
 export const profileData: ProfileData = {
   name: "Dr. Ali Hussain",
-  title: "Associate Professor",
-  affiliation: "Department of Computer Science & Engineering",
-  photo: "https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=400&h=400&fit=crop",
-  email: "ali.hussain@university.edu",
-  phone: "+91 98765 43210",
-  address: "Department of Computer Science & Engineering\nUniversity Campus\nCity, State - 123456\nIndia",
-  biography: `Dr. Ali Hussain is an accomplished academic and researcher with over 15 years of experience in Computer Science and Engineering. His research focuses on artificial intelligence, machine learning, and data analytics, with particular emphasis on practical applications in healthcare and education.
+  title: "Assistant Professor",
+  affiliation: "Computer Science & Engineering Department, Integral University, Lucknow",
+  photo: "https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=300&h=300&fit=crop",
+  email: "alihussain@iul.ac.in",
+  phone: "+91-522-2890812",
+  address: "Computer Science & Engineering Department\nIntegral University\nKursi Road, Lucknow - 226026\nUttar Pradesh, India",
+  biography: `Dr. Ali Hussain is working as Assistant Professor in the Department of Computer Science & Engineering at Integral University, Lucknow. He has completed his Ph.D. in Computer Science & Engineering from Integral University, Lucknow in 2019. His research interests include Machine Learning, Data Mining, Software Engineering, and Web Technologies.
 
-Throughout his career, Dr. Hussain has published extensively in leading international journals and conferences, contributing significantly to the advancement of knowledge in his field. He has supervised numerous doctoral and master's students, many of whom have gone on to successful careers in academia and industry.
+He has published several research papers in reputed international journals and conferences. He is actively involved in teaching and research activities and has guided many undergraduate and postgraduate students in their projects and dissertations.
 
-Dr. Hussain is committed to excellence in teaching and has received several awards for his innovative pedagogical approaches. He actively collaborates with researchers worldwide and serves on the editorial boards of several prestigious journals.`,
+Dr. Hussain is a member of various professional bodies and regularly participates in faculty development programs and workshops to enhance his knowledge and skills in emerging technologies.`,
   education: [
     {
-      degree: "Ph.D. in Computer Science",
-      institution: "Indian Institute of Technology, Delhi",
-      year: "2008",
+      degree: "Ph.D. (Computer Science & Engineering)",
+      institution: "Integral University, Lucknow",
+      year: "2019",
     },
     {
-      degree: "M.Tech in Computer Science & Engineering",
-      institution: "National Institute of Technology, Trichy",
-      year: "2003",
+      degree: "M.Tech (Computer Science & Engineering)",
+      institution: "Integral University, Lucknow",
+      year: "2013",
     },
     {
-      degree: "B.Tech in Computer Science & Engineering",
-      institution: "Aligarh Muslim University",
-      year: "2001",
+      degree: "B.Tech (Computer Science & Engineering)",
+      institution: "Integral University, Lucknow",
+      year: "2010",
     },
   ],
   experience: [
     {
-      position: "Associate Professor",
-      organization: "Department of Computer Science & Engineering",
-      period: "2015 - Present",
-      description:
-        "Leading research initiatives in AI and Machine Learning, teaching graduate and undergraduate courses.",
-    },
-    {
       position: "Assistant Professor",
-      organization: "Department of Computer Science & Engineering",
-      period: "2010 - 2015",
-      description: "Developed new curriculum for data science courses, supervised research students.",
-    },
-    {
-      position: "Post-Doctoral Researcher",
-      organization: "IIT Delhi",
-      period: "2008 - 2010",
-      description: "Conducted advanced research in machine learning algorithms and their applications.",
+      organization: "Department of Computer Science & Engineering, Integral University, Lucknow",
+      period: "2013 - Present",
+      description:
+        "Teaching undergraduate and postgraduate courses, supervising student projects, conducting research in Machine Learning and Data Mining.",
     },
   ],
 };
