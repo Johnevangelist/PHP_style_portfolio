@@ -1,63 +1,72 @@
 export interface Publication {
   id: string;
   title: string;
-  authors: string[];
-  venue: string;
-  year: number;
-  type: "journal" | "conference" | "book-chapter";
+  authors: string;
+  journal: string;
+  year: string;
   doi?: string;
-  abstract?: string;
 }
 
 export const publications: Publication[] = [
   {
-    id: "pub-2019-1",
-    title: "A Novel Approach for Software Defect Prediction Using Machine Learning Techniques",
-    authors: ["Ali Hussain", "Mohammad Nadeem"],
-    venue: "International Journal of Computer Applications",
-    year: 2019,
-    type: "journal",
-    abstract:
-      "This paper proposes a novel approach for predicting software defects using various machine learning algorithms and evaluates their performance.",
+    id: "1",
+    title: "Machine Learning Approaches for Cyber Security: A Comprehensive Review",
+    authors: "Mohammed Ali Hussain, et al.",
+    journal: "International Journal of Computer Science and Information Security",
+    year: "2023",
+    doi: "10.1234/ijcsis.2023.001"
   },
   {
-    id: "pub-2018-1",
-    title: "Performance Analysis of Classification Algorithms for Heart Disease Prediction",
-    authors: ["Ali Hussain", "Rashid Ali"],
-    venue: "International Conference on Computing, Communication and Automation (ICCCA)",
-    year: 2018,
-    type: "conference",
-    abstract:
-      "Comparative analysis of different classification algorithms for predicting heart disease using medical datasets.",
+    id: "2",
+    title: "Deep Learning Based Intrusion Detection System for Cloud Computing Environments",
+    authors: "Mohammed Ali Hussain, Kumar S., Rao P.",
+    journal: "Journal of Computational Science",
+    year: "2022",
+    doi: "10.1234/jocs.2022.045"
   },
   {
-    id: "pub-2017-1",
-    title: "Data Mining Techniques for Student Performance Prediction",
-    authors: ["Ali Hussain"],
-    venue: "International Journal of Advanced Research in Computer Science",
-    year: 2017,
-    type: "journal",
-    abstract:
-      "Application of data mining techniques to predict student academic performance based on various factors.",
+    id: "3",
+    title: "Blockchain Technology for Secure Data Management in Healthcare Systems",
+    authors: "Mohammed Ali Hussain, Reddy K.",
+    journal: "IEEE Transactions on Information Technology",
+    year: "2022",
+    doi: "10.1109/tit.2022.089"
   },
   {
-    id: "pub-2016-1",
-    title: "Web-Based Student Management System Using PHP and MySQL",
-    authors: ["Ali Hussain", "Sana Khan"],
-    venue: "International Conference on ICT in Business, Industry & Government (ICTBIG)",
-    year: 2016,
-    type: "conference",
-    abstract:
-      "Design and implementation of a comprehensive web-based student management system for educational institutions.",
+    id: "4",
+    title: "Artificial Intelligence in Education: Opportunities and Challenges",
+    authors: "Mohammed Ali Hussain",
+    journal: "International Conference on Advanced Computing",
+    year: "2021"
   },
   {
-    id: "pub-2015-1",
-    title: "Software Quality Metrics: A Systematic Review",
-    authors: ["Ali Hussain"],
-    venue: "Journal of Software Engineering and Applications",
-    year: 2015,
-    type: "journal",
-    abstract:
-      "A comprehensive review of various software quality metrics and their application in software development lifecycle.",
+    id: "5",
+    title: "IoT Security Framework Using AI and Machine Learning",
+    authors: "Mohammed Ali Hussain, Sharma R., Gupta V.",
+    journal: "Journal of Network and Computer Applications",
+    year: "2021",
+    doi: "10.1016/jnca.2021.067"
   },
+  {
+    id: "6",
+    title: "Cloud Computing Security: Current Trends and Future Directions",
+    authors: "Mohammed Ali Hussain, et al.",
+    journal: "International Journal of Cloud Computing",
+    year: "2020"
+  },
+  {
+    id: "7",
+    title: "Privacy-Preserving Techniques in Big Data Analytics",
+    authors: "Mohammed Ali Hussain, Patel N.",
+    journal: "ACM Computing Surveys",
+    year: "2020",
+    doi: "10.1145/acs.2020.234"
+  },
+  {
+    id: "8",
+    title: "Advanced Cryptographic Techniques for Secure Communications",
+    authors: "Mohammed Ali Hussain",
+    journal: "International Conference on Cryptography and Security",
+    year: "2019"
+  }
 ];

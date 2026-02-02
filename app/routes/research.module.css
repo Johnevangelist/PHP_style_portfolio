@@ -1,64 +1,152 @@
-.content {
-  max-width: 1000px;
-  margin: 0 auto;
+.page {
+  min-height: 100vh;
+  background: white;
 }
 
-.grid {
+.heroSection {
+  height: 300px;
+  background: url('https://images.unsplash.com/photo-1521737711867-e3b97375f902?w=1600&h=300&fit=crop') center/cover;
+  position: relative;
+}
+
+.heroOverlay {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(to right, rgba(13, 59, 102, 0.9), rgba(13, 59, 102, 0.7));
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.heroTitle {
+  font-family: var(--font-heading);
+  font-size: 2.5rem;
+  font-weight: 600;
+  color: white;
+  margin: 0;
+}
+
+.contentSection {
+  padding: var(--space-9) 0;
+  background: var(--color-light-bg);
+}
+
+.container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 var(--space-4);
+}
+
+.section {
+  margin-bottom: var(--space-9);
+}
+
+.sectionTitle {
+  font-family: var(--font-heading);
+  font-size: 2rem;
+  font-weight: 600;
+  color: var(--color-navy);
+  margin: 0 0 var(--space-3) 0;
+  text-align: center;
+}
+
+.divider {
+  width: 60px;
+  height: 3px;
+  background: var(--color-gold);
+  margin: 0 auto var(--space-6);
+}
+
+.intro {
+  font-family: var(--font-body);
+  font-size: 1rem;
+  line-height: 1.7;
+  color: var(--color-neutral-10);
+  text-align: center;
+  max-width: 800px;
+  margin: 0 auto var(--space-8);
+}
+
+.reviewGrid {
   display: grid;
-  grid-template-columns: repeat(auto-fill, minmax(450px, 1fr));
+  grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+  gap: var(--space-6);
+}
+
+.reviewCard {
+  background: white;
+  border: 1px solid var(--color-neutral-4);
+  border-radius: var(--radius-3);
+  padding: var(--space-6);
+  text-align: center;
+  transition: all 0.3s ease;
+}
+
+.reviewCard:hover {
+  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.1);
+  border-color: var(--color-accent-6);
+}
+
+.reviewCard p {
+  font-family: var(--font-body);
+  font-size: 0.938rem;
+  line-height: 1.7;
+  color: var(--color-neutral-11);
+  margin: 0;
+}
+
+.membershipList {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
   gap: var(--space-5);
 }
 
-.card {
-  background-color: var(--color-neutral-2);
-  border: 1px solid var(--color-neutral-5);
+.membershipCard {
+  background: white;
+  border: 1px solid var(--color-neutral-4);
   border-radius: var(--radius-3);
   padding: var(--space-5);
-  transition: all 0.3s var(--ease-out);
-  height: 100%;
   display: flex;
-  flex-direction: column;
+  align-items: center;
+  gap: var(--space-4);
+  transition: all 0.3s ease;
 }
 
-.card:hover {
-  border-color: var(--color-accent-7);
-  box-shadow: var(--shadow-2);
-  transform: translateY(-2px);
+.membershipCard:hover {
+  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.1);
+  border-color: var(--color-accent-6);
+  transform: translateX(4px);
 }
 
-.cardTitle {
-  font: var(--font-heading);
-  font-size: var(--font-size-3);
-  color: var(--color-accent-11);
-  margin: 0 0 var(--space-3) 0;
-}
-
-.cardDescription {
-  font: var(--font-body);
-  color: var(--color-neutral-11);
-  line-height: var(--font-lineheight-3);
-  margin: 0 0 var(--space-4) 0;
-  flex: 1;
-}
-
-.keywords {
+.membershipIcon {
+  width: 40px;
+  height: 40px;
+  background: var(--color-success-9);
+  color: white;
+  border-radius: 50%;
   display: flex;
-  flex-wrap: wrap;
-  gap: var(--space-2);
-  margin-top: auto;
+  align-items: center;
+  justify-content: center;
+  font-weight: bold;
+  font-size: 1.25rem;
+  flex-shrink: 0;
 }
 
-.keyword {
-  font: var(--font-caption);
-  background-color: var(--color-accent-3);
-  color: var(--color-accent-11);
-  padding: var(--space-1) var(--space-2);
-  border-radius: var(--radius-2);
+.membershipCard span {
+  font-family: var(--font-heading);
+  font-size: 1rem;
   font-weight: 500;
+  color: var(--color-navy);
 }
 
-@media (max-width: 768px) {
-  .grid {
-    grid-template-columns: 1fr;
+@media (max-width: 968px) {
+  .heroTitle {
+    font-size: 1.75rem;
+    padding: 0 var(--space-4);
+    text-align: center;
+  }
+
+  .sectionTitle {
+    font-size: 1.5rem;
   }
 }

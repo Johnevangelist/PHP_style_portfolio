@@ -1,63 +1,57 @@
 import type { Route } from "./+types/about";
-import { PageLayout } from "~/components/page-layout/page-layout";
-import { profileData } from "~/data/profile";
 import styles from "./about.module.css";
+import { Header } from "~/components/header/header";
+import { Footer } from "~/components/footer/footer";
+import { profile } from "~/data/profile";
 
 export function meta({}: Route.MetaArgs) {
   return [
-    { title: "About - Dr. Ali Hussain" },
-    {
-      name: "description",
-      content: "Learn about Dr. Ali Hussain's academic background, qualifications, and professional experience",
-    },
+    { title: "About - Dr. Mohammed Ali Hussain" },
+    { name: "description", content: "Learn more about Dr. Mohammed Ali Hussain" },
   ];
 }
 
 export default function About() {
   return (
-    <PageLayout heroTitle="About Me" heroSubtitle="Academic Background & Professional Experience">
-      <div className={styles.content}>
-        <div className={styles.profileHeader}>
-          <img src={profileData.photo} alt={profileData.name} className={styles.profileImage} />
-          <div className={styles.profileInfo}>
-            <h2 className={styles.profileName}>{profileData.name}</h2>
-            <p className={styles.profileTitle}>{profileData.title}</p>
-            <p className={styles.profileAffiliation}>{profileData.affiliation}</p>
+    <div className={styles.page}>
+      <Header />
+      
+      <section className={styles.heroSection}>
+        <div className={styles.heroOverlay}>
+          <h1 className={styles.heroTitle}>About Dr. Mohammed Ali Hussain</h1>
+        </div>
+      </section>
+
+      <section className={styles.contentSection}>
+        <div className={styles.container}>
+          <div className={styles.grid}>
+            <div className={styles.imageColumn}>
+              <img src={profile.image} alt={profile.name} className={styles.profileImage} />
+            </div>
+            <div className={styles.textColumn}>
+              <h2 className={styles.title}>Biography</h2>
+              <div className={styles.divider}></div>
+              <p className={styles.text}>{profile.bio}</p>
+
+              <h3 className={styles.subtitle}>Academic Excellence</h3>
+              <p className={styles.text}>
+                With over two decades of dedicated service in academia, Dr. Hussain has made significant contributions 
+                to the field of Computer Science. His research focuses on emerging technologies, artificial intelligence, 
+                machine learning, and cyber security.
+              </p>
+
+              <h3 className={styles.subtitle}>Global Recognition</h3>
+              <p className={styles.text}>
+                His work has been recognized internationally with prestigious awards including the Masters Grade Award 
+                for Teaching and Research Excellence, and the Technological Research & Dedicated Teaching Professional 
+                Award from the Society of Engineers & Technicians, Kuala Lumpur, Malaysia.
+              </p>
+            </div>
           </div>
         </div>
+      </section>
 
-        <section className={styles.section}>
-          <h2 className={styles.sectionTitle}>Biography</h2>
-          <p className={styles.biography}>{profileData.biography}</p>
-        </section>
-
-        <section className={styles.section}>
-          <h2 className={styles.sectionTitle}>Education</h2>
-          <ul className={styles.list}>
-            {profileData.education.map((edu, index) => (
-              <li key={index} className={styles.listItem}>
-                <h3 className={styles.itemTitle}>{edu.degree}</h3>
-                <p className={styles.itemSubtitle}>{edu.institution}</p>
-                <p className={styles.itemMeta}>{edu.year}</p>
-              </li>
-            ))}
-          </ul>
-        </section>
-
-        <section className={styles.section}>
-          <h2 className={styles.sectionTitle}>Professional Experience</h2>
-          <ul className={styles.list}>
-            {profileData.experience.map((exp, index) => (
-              <li key={index} className={styles.listItem}>
-                <h3 className={styles.itemTitle}>{exp.position}</h3>
-                <p className={styles.itemSubtitle}>{exp.organization}</p>
-                <p className={styles.itemMeta}>{exp.period}</p>
-                {exp.description && <p className={styles.itemDescription}>{exp.description}</p>}
-              </li>
-            ))}
-          </ul>
-        </section>
-      </div>
-    </PageLayout>
+      <Footer />
+    </div>
   );
 }
