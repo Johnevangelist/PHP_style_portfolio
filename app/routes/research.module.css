@@ -87,6 +87,14 @@
   border-color: var(--color-accent-6);
 }
 
+.reviewYear {
+  display: block;
+  margin-top: var(--space-2);
+  font-size: 0.813rem;
+  color: var(--color-accent-9);
+  font-weight: 600;
+}
+
 .reviewCard p {
   font-family: var(--font-body);
   font-size: 0.938rem;

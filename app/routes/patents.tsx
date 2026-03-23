@@ -2,37 +2,20 @@ import type { Route } from "./+types/patents";
 import styles from "./publications.module.css";
 import { Header } from "~/components/header/header";
 import { Footer } from "~/components/footer/footer";
+import { patents } from "~/data/patents";
 
 export function meta({}: Route.MetaArgs) {
   return [
-    { title: "Patents - Dr. Mohammed Ali Hussain" },
-    { name: "description", content: "Patents by Dr. Mohammed Ali Hussain" },
+    { title: "Patents - Dr. Aparna Gullapelly" },
+    { name: "description", content: "Patents by Dr. Aparna Gullapelly" },
   ];
 }
 
-const patents = [
-  {
-    id: "1",
-    title: "AI-Based Security Framework for Cloud Computing",
-    number: "PAT2021-001",
-    date: "2021",
-    status: "Granted"
-  },
-  {
-    id: "2",
-    title: "Machine Learning Algorithm for Intrusion Detection",
-    number: "PAT2020-045",
-    date: "2020",
-    status: "Granted"
-  },
-  {
-    id: "3",
-    title: "Blockchain-Based Authentication System",
-    number: "PAT2022-089",
-    date: "2022",
-    status: "Pending"
-  }
-];
+const statusColor: Record<string, string> = {
+  Granted: "var(--color-success-9)",
+  Published: "var(--color-accent-9)",
+  Filed: "var(--color-neutral-8)"
+};
 
 export default function Patents() {
   return (
@@ -52,13 +35,24 @@ export default function Patents() {
               <div key={patent.id} className={styles.publicationCard}>
                 <div className={styles.publicationHeader}>
                   <h3 className={styles.publicationTitle}>{patent.title}</h3>
-                  <span className={styles.badge}>{patent.status}</span>
+                  <span
+                    className={styles.badge}
+                    style={{ backgroundColor: statusColor[patent.status] ?? "var(--color-neutral-8)", color: "#fff" }}
+                  >
+                    {patent.status}
+                  </span>
                 </div>
                 <div className={styles.publicationMeta}>
-                  <span>Patent Number: {patent.number}</span>
+                  <span>Patent No: {patent.number}</span>
+                  {patent.date && <><span>•</span><span>{patent.date}</span></>}
                   <span>•</span>
-                  <span>{patent.date}</span>
+                  <span>{patent.type}</span>
                 </div>
+                {patent.coinventors && (
+                  <p className={styles.publicationAuthors}>
+                    <strong>Co-inventors:</strong> {patent.coinventors}
+                  </p>
+                )}
               </div>
             ))}
           </div>

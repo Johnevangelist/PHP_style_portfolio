@@ -5,12 +5,12 @@ import { Footer } from "~/components/footer/footer";
 import { profile } from "~/data/profile";
 import { achievements } from "~/data/achievements";
 import { reviewJournals } from "~/data/reviews";
-import { Award, GraduationCap, Users, BookOpen } from "lucide-react";
+import { Award, GraduationCap, BookOpen, FileText } from "lucide-react";
 
 export function meta({}: Route.MetaArgs) {
   return [
-    { title: "Dr. Mohammed Ali Hussain - Academic Portfolio" },
-    { name: "description", content: "Professor Dr. Mohammed Ali Hussain - Academic Portfolio and Research" },
+    { title: "Dr. Aparna Gullapelly - Academic Portfolio" },
+    { name: "description", content: "Associate Professor Dr. Aparna Gullapelly - Academic Portfolio and Research" },
   ];
 }
 
@@ -24,10 +24,13 @@ export default function Home() {
         <div className={styles.heroOverlay}>
           <div className={styles.heroContent}>
             <h1 className={styles.heroTitle}>
-              Innovative Technological Research & Dedicated Teaching Professional Award
+              Dr. Aparna Gullapelly
             </h1>
             <p className={styles.heroSubtitle}>
-              from Society of Engineers & Technicians, Kuala Lumpur, Malaysia.
+              Associate Professor, CSE Department &bull; Hyderabad Institute of Technology and Management
+            </p>
+            <p className={styles.heroSubtitle}>
+              Post-Doc &bull; Singapore Institute of Technology &bull; 18+ Years of Teaching Experience
             </p>
           </div>
         </div>
@@ -56,27 +59,27 @@ export default function Home() {
             {/* Review Member Section */}
             <section className={styles.section}>
               <div className={styles.card}>
-                <h2 className={styles.cardTitle}>Review Member</h2>
+                <h2 className={styles.cardTitle}>Peer Reviewer</h2>
                 <p className={styles.cardText}>
-                  Acting as a peer reviewer is a great honour in most counts in Emerging disciplines with high credentials who take their time to provide critical review.
+                  Active peer reviewer for Springer, CRC Press, and IGI Global publications. Recognized reviewer for IJIRT, IJRAR, and JETIR journals. Received formal appreciation from CRC Press for review contributions.
                 </p>
               </div>
             </section>
 
-            {/* Memberships Section */}
+            {/* Role Section */}
             <section className={styles.section}>
               <div className={styles.card}>
-                <h2 className={styles.cardTitle}>Memberships</h2>
+                <h2 className={styles.cardTitle}>Department Roles</h2>
                 <p className={styles.cardText}>
-                  Become a part of the dynamic changes happening in engineering industry worldwide by becoming a part of Vibrant communities.
+                  Currently serving as In-charge for the Center of Excellence (Cyber Security), NBA Coordinator, TLC Coordinator, Moodle Coordinator, and BOS Member at HITAM.
                 </p>
               </div>
             </section>
 
-            {/* Acting as Section */}
+            {/* Research Focus */}
             <section className={styles.fullWidthSection}>
               <p className={styles.actingText}>
-                <strong>Acting as Project Director and Advisor for Systematic Corporate Policy Development !!!</strong>
+                <strong>Research Interests: Machine Learning, Deep Learning, Computer Vision, IoT, Cybersecurity &amp; AI-Driven Education Systems</strong>
               </p>
             </section>
           </main>
@@ -88,10 +91,10 @@ export default function Home() {
         <div className={styles.container}>
           <div className={styles.aboutGrid}>
             <div className={styles.aboutImage}>
-              <img src="https://images.unsplash.com/photo-1507537362848-9c7e70b7b5c1?w=600&h=400&fit=crop" alt="Dr. Mohammed Ali Hussain" />
+              <img src="https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?w=600&h=400&fit=crop" alt="Dr. Aparna Gullapelly" />
             </div>
             <div className={styles.aboutContent}>
-              <h2 className={styles.sectionTitle}>About Dr.Mohammed Ali Hussain</h2>
+              <h2 className={styles.sectionTitle}>About Dr. Aparna Gullapelly</h2>
               <div className={styles.divider}></div>
               <p className={styles.aboutText}>{profile.bio}</p>
               <button className={styles.readMoreBtn}>READ MORE ›</button>
@@ -137,24 +140,24 @@ export default function Home() {
         <div className={styles.container}>
           <div className={styles.statsGrid}>
             <div className={styles.statCard}>
-              <Award className={styles.statIcon} size={48} />
-              <div className={styles.statNumber}>{profile.stats.citations}</div>
-              <div className={styles.statLabel}>Citations</div>
+              <GraduationCap className={styles.statIcon} size={48} />
+              <div className={styles.statNumber}>{profile.stats.experience}+</div>
+              <div className={styles.statLabel}>Years of Experience</div>
+            </div>
+            <div className={styles.statCard}>
+              <FileText className={styles.statIcon} size={48} />
+              <div className={styles.statNumber}>{profile.stats.patents}+</div>
+              <div className={styles.statLabel}>Patents Filed/Published</div>
             </div>
             <div className={styles.statCard}>
               <BookOpen className={styles.statIcon} size={48} />
-              <div className={styles.statNumber}>{profile.stats.publications}</div>
-              <div className={styles.statLabel}>Publications</div>
+              <div className={styles.statNumber}>{profile.stats.publications}+</div>
+              <div className={styles.statLabel}>Scopus/WoS Publications</div>
             </div>
             <div className={styles.statCard}>
-              <Users className={styles.statIcon} size={48} />
-              <div className={styles.statNumber}>{profile.stats.members}</div>
-              <div className={styles.statLabel}>As Review Member</div>
-            </div>
-            <div className={styles.statCard}>
-              <GraduationCap className={styles.statIcon} size={48} />
-              <div className={styles.statNumber}>{profile.stats.memberships}</div>
-              <div className={styles.statLabel}>Memberships</div>
+              <Award className={styles.statIcon} size={48} />
+              <div className={styles.statNumber}>{profile.stats.books}+</div>
+              <div className={styles.statLabel}>Books Published</div>
             </div>
           </div>
         </div>

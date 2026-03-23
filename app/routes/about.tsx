@@ -6,8 +6,8 @@ import { profile } from "~/data/profile";
 
 export function meta({}: Route.MetaArgs) {
   return [
-    { title: "About - Dr. Mohammed Ali Hussain" },
-    { name: "description", content: "Learn more about Dr. Mohammed Ali Hussain" },
+    { title: "About - Dr. Aparna Gullapelly" },
+    { name: "description", content: "Learn more about Dr. Aparna Gullapelly, Associate Professor in CSE at HITAM" },
   ];
 }
 
@@ -18,7 +18,7 @@ export default function About() {
       
       <section className={styles.heroSection}>
         <div className={styles.heroOverlay}>
-          <h1 className={styles.heroTitle}>About Dr. Mohammed Ali Hussain</h1>
+          <h1 className={styles.heroTitle}>About Dr. Aparna Gullapelly</h1>
         </div>
       </section>
 
@@ -33,18 +33,26 @@ export default function About() {
               <div className={styles.divider}></div>
               <p className={styles.text}>{profile.bio}</p>
 
-              <h3 className={styles.subtitle}>Academic Excellence</h3>
+              <h3 className={styles.subtitle}>Educational Qualifications</h3>
               <p className={styles.text}>
-                With over two decades of dedicated service in academia, Dr. Hussain has made significant contributions 
-                to the field of Computer Science. His research focuses on emerging technologies, artificial intelligence, 
-                machine learning, and cyber security.
+                Post-Doc in Computer Science &amp; Engineering (2024–2025) from Singapore Institute of Technology, Singapore.
+                Ph.D. in CSE (2019–2024) from KLEF, Hyderabad. M.Tech in Computer Science (2010–2012) from SREC, JNTU Hyderabad with 75% aggregate.
+                B.Tech in CSE (2004–2007) from University College of Engineering, Kakatiya University with 71% aggregate.
+                Qualified TS-SET – July 2019.
               </p>
 
-              <h3 className={styles.subtitle}>Global Recognition</h3>
+              <h3 className={styles.subtitle}>Department Roles at HITAM</h3>
+              <ul className={styles.rolesList}>
+                {profile.departmentRoles.map((role, i) => (
+                  <li key={i}>{role}</li>
+                ))}
+              </ul>
+
+              <h3 className={styles.subtitle}>Personal Profile</h3>
               <p className={styles.text}>
-                His work has been recognized internationally with prestigious awards including the Masters Grade Award 
-                for Teaching and Research Excellence, and the Technological Research & Dedicated Teaching Professional 
-                Award from the Society of Engineers & Technicians, Kuala Lumpur, Malaysia.
+                <strong>Date of Birth:</strong> {profile.personalProfile.dateOfBirth}<br />
+                <strong>Nationality:</strong> {profile.personalProfile.nationality}<br />
+                <strong>Languages Known:</strong> {profile.personalProfile.languagesKnown}
               </p>
             </div>
           </div>

@@ -45,6 +45,16 @@
   margin-bottom: var(--space-8);
 }
 
+.sectionHeading {
+  font-family: var(--font-heading);
+  font-size: 1.5rem;
+  font-weight: 600;
+  color: var(--color-navy);
+  margin: var(--space-8) 0 var(--space-5) 0;
+  padding-bottom: var(--space-3);
+  border-bottom: 2px solid var(--color-accent-4);
+}
+
 .publicationsList {
   display: flex;
   flex-direction: column;

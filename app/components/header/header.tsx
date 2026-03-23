@@ -11,8 +11,8 @@ export function Header() {
       <div className={styles.container}>
         <NavLink to="/" className={styles.logo}>
           <div className={styles.logoText}>
-            <span className={styles.logoTitle}>Dr. Mohammed</span>
-            <span className={styles.logoSubtitle}>Ali Hussain</span>
+            <span className={styles.logoTitle}>Dr. Aparna</span>
+            <span className={styles.logoSubtitle}>Gullapelly</span>
           </div>
         </NavLink>
 

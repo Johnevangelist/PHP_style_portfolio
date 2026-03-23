@@ -10,19 +10,19 @@ export function Footer() {
           <div className={styles.about}>
             <h3 className={styles.title}>About</h3>
             <p className={styles.text}>
-              Dr. Mohammed Ali Hussain is a dedicated academician with over two decades of experience in Computer Science. 
-              He is committed to advancing research and education in emerging technologies.
+              Dr. Aparna Gullapelly is an Associate Professor in CSE at HITAM, Hyderabad with 18+ years of teaching experience,
+              a Post-Doc from Singapore Institute of Technology, and expertise in AI, ML, Deep Learning, and Computer Vision.
             </p>
           </div>
 
           <div className={styles.achievements}>
-            <h3 className={styles.title}>Achievements</h3>
+            <h3 className={styles.title}>Key Highlights</h3>
             <ul className={styles.list}>
-              <li>Masters Grade Award-18</li>
-              <li>Engineering & Technology Award</li>
-              <li>Masters Grade Award for Teaching and Research Excellence Award-17</li>
-              <li>Best Teacher Award, Sri University-17</li>
-              <li>Best Computer Science Faculty Award-14</li>
+              <li>Post-Doc – Singapore Institute of Technology (2025)</li>
+              <li>Ph.D. – KLEF, Hyderabad (2024)</li>
+              <li>14+ National Patents Filed/Published/Granted</li>
+              <li>6+ Books Published</li>
+              <li>IUCEE Certified Engineering Educator (2023)</li>
             </ul>
           </div>
 
@@ -44,7 +44,7 @@ export function Footer() {
         </div>
 
         <div className={styles.bottom}>
-          <p>Dr. Mohammed Ali Hussain - © Copyright 2026. All Rights Reserved. Designed by Ultra Web Infinity</p>
+          <p>Dr. Aparna Gullapelly &copy; Copyright 2026. All Rights Reserved.</p>
         </div>
       </div>
     </footer>

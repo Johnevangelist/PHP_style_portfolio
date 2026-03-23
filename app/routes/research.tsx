@@ -6,18 +6,20 @@ import { reviewJournals } from "~/data/reviews";
 
 export function meta({}: Route.MetaArgs) {
   return [
-    { title: "Reviews & Membership - Dr. Mohammed Ali Hussain" },
-    { name: "description", content: "Review memberships and professional affiliations" },
+    { title: "Reviews & Membership - Dr. Aparna Gullapelly" },
+    { name: "description", content: "Review memberships and professional affiliations of Dr. Aparna Gullapelly" },
   ];
 }
 
-const memberships = [
-  "IEEE Member",
-  "ACM Member",
-  "Computer Society of India",
-  "International Association of Engineers (IAENG)",
-  "Association for Computing Machinery",
-  "Indian Society for Technical Education"
+const conferences = [
+  "AI Chatbot for Hospital Management System – ICMET 2025 (April 24, 2025)",
+  "IoT Vehicle System Ensuring Helmet and Seat Belt Usage – ICMET 2025 (ET-CSM Track)",
+  "Predictive Modelling for Early Diagnosis of Chronic Kidney Disease Using Machine Learning – ICASTM-II 2025",
+  "Automated Brain Tumor Classification Using Deep Learning and CNNs – ICASTM-II 2025 (April 11–12, 2025)",
+  "AI-Based Pedagogical Framework for Improving Engagement of EFL Learners in Higher Education – ICICNCT 2025 (Scopus Indexed)",
+  "Log Monitoring and Alerting System using DevOps – Grenze International Journal, 2026",
+  "Road Accident Severity Prediction – Grenze International Journal, Jan 2026",
+  "Automatic and Efficient Sound-Based Early Fault Detection for Vehicles – IEEE ICDSIS 2025"
 ];
 
 export default function Research() {
@@ -27,7 +29,7 @@ export default function Research() {
       
       <section className={styles.heroSection}>
         <div className={styles.heroOverlay}>
-          <h1 className={styles.heroTitle}>Reviews & Membership</h1>
+          <h1 className={styles.heroTitle}>Reviews & Conferences</h1>
         </div>
       </section>
 
@@ -37,30 +39,30 @@ export default function Research() {
             <h2 className={styles.sectionTitle}>As Review Member</h2>
             <div className={styles.divider}></div>
             <p className={styles.intro}>
-              Acting as a peer reviewer is a great honour in most counts in Emerging disciplines with 
-              high credentials who take their time to provide critical review.
+              Dr. Aparna Gullapelly actively serves as a peer reviewer for renowned international publishers
+              including Springer, CRC Press, and IGI Global, and is a recognized reviewer for multiple reputed journals.
             </p>
             <div className={styles.reviewGrid}>
               {reviewJournals.map((journal) => (
                 <div key={journal.id} className={styles.reviewCard}>
                   <p>{journal.name}</p>
+                  {journal.year && <span className={styles.reviewYear}>{journal.year}</span>}
                 </div>
               ))}
             </div>
           </div>
 
           <div className={styles.section}>
-            <h2 className={styles.sectionTitle}>Professional Memberships</h2>
+            <h2 className={styles.sectionTitle}>Conference Presentations</h2>
             <div className={styles.divider}></div>
             <p className={styles.intro}>
-              Become a part of the dynamic changes happening in engineering industry worldwide by 
-              becoming a part of Vibrant communities.
+              Presented research at multiple national and international conferences on AI, ML, IoT, and Computer Vision.
             </p>
             <div className={styles.membershipList}>
-              {memberships.map((membership, index) => (
+              {conferences.map((conf, index) => (
                 <div key={index} className={styles.membershipCard}>
                   <div className={styles.membershipIcon}>✓</div>
-                  <span>{membership}</span>
+                  <span>{conf}</span>
                 </div>
               ))}
             </div>
