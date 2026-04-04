@@ -7,5 +7,5 @@ export default [
   route("patents", "routes/patents.tsx"),
   route("awards", "routes/awards.tsx"),
   route("research", "routes/research.tsx"),
-  route("contact", "routes/contact.tsx"),
+  route("gallery", "routes/gallery.tsx"),
 ] satisfies RouteConfig;

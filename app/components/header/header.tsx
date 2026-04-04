@@ -68,11 +68,11 @@ export function Header() {
             REVIEWS/MEMBERSHIP
           </NavLink>
           <NavLink 
-            to="/contact" 
+            to="/gallery" 
             className={({ isActive }) => isActive ? styles.navLinkActive : styles.navLink}
             onClick={() => setMobileMenuOpen(false)}
           >
-            SCHOLARS
+            GALLERY
           </NavLink>
         </nav>
       </div>
