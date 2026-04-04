@@ -82,3 +82,18 @@
   color: rgba(255, 255, 255, 0.6);
   margin: 0;
 }
+
+.builtBy {
+  margin-top: var(--space-2) !important;
+}
+
+.builtByLink {
+  color: var(--color-gold);
+  text-decoration: none;
+  transition: opacity 0.2s ease;
+}
+
+.builtByLink:hover {
+  opacity: 0.8;
+  text-decoration: underline;
+}
