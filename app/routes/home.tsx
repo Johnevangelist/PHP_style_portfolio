@@ -91,7 +91,7 @@ export default function Home() {
         <div className={styles.container}>
           <div className={styles.aboutGrid}>
             <div className={styles.aboutImage}>
-              <img src="https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?w=600&h=400&fit=crop" alt="Dr. Aparna Gullapelly" />
+              <img src="/aparna-profile.png" alt="Dr. Aparna Gullapelly" />
             </div>
             <div className={styles.aboutContent}>
               <h2 className={styles.sectionTitle}>About Dr. Aparna Gullapelly</h2>
