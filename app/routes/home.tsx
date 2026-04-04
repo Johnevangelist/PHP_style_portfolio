@@ -5,6 +5,8 @@ import { Footer } from "~/components/footer/footer";
 import { profile } from "~/data/profile";
 import { achievements } from "~/data/achievements";
 import { reviewJournals } from "~/data/reviews";
+import { galleryPhotos } from "~/data/gallery";
+import { GallerySection } from "~/components/gallery/gallery-section";
 import { Award, GraduationCap, BookOpen, FileText } from "lucide-react";
 
 export function meta({}: Route.MetaArgs) {
@@ -76,12 +78,7 @@ export default function Home() {
               </div>
             </section>
 
-            {/* Research Focus */}
-            <section className={styles.fullWidthSection}>
-              <p className={styles.actingText}>
-                <strong>Research Interests: Machine Learning, Deep Learning, Computer Vision, IoT, Cybersecurity &amp; AI-Driven Education Systems</strong>
-              </p>
-            </section>
+
           </main>
         </div>
       </div>
@@ -175,6 +172,15 @@ export default function Home() {
               </div>
             ))}
           </div>
+        </div>
+      </section>
+
+      {/* Gallery Section */}
+      <section className={styles.gallerySection}>
+        <div className={styles.container}>
+          <h2 className={styles.sectionTitleDark}>Gallery</h2>
+          <div className={styles.dividerDark}></div>
+          <GallerySection photos={galleryPhotos} />
         </div>
       </section>
 
