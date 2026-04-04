@@ -249,17 +249,18 @@
   gap: var(--space-4);
   justify-content: center;
   margin-top: var(--space-6);
+  flex-wrap: wrap;
 }
 
 .tab,
 .tabActive {
-  width: 80px;
-  height: 80px;
+  width: 72px;
+  height: 72px;
   border-radius: 50%;
   font-family: var(--font-heading);
-  font-size: 1.5rem;
+  font-size: 1.25rem;
   font-weight: 600;
-  border: none;
+  border: 2px solid rgba(255, 255, 255, 0.3);
   cursor: pointer;
   transition: all 0.3s ease;
 }
@@ -269,9 +270,85 @@
   color: white;
 }
 
+.tab:hover {
+  background: rgba(255, 255, 255, 0.2);
+  border-color: rgba(255, 255, 255, 0.6);
+}
+
 .tabActive {
   background: var(--color-gold);
   color: var(--color-navy);
+  border-color: var(--color-gold);
+}
+
+/* Publications list inside home section */
+.publicationsList {
+  margin-top: var(--space-8);
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-5);
+  text-align: left;
+}
+
+.publicationItem {
+  display: flex;
+  gap: var(--space-4);
+  align-items: flex-start;
+  background: rgba(255, 255, 255, 0.06);
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  border-radius: var(--radius-3);
+  padding: var(--space-5) var(--space-6);
+  transition: background 0.2s ease;
+}
+
+.publicationItem:hover {
+  background: rgba(255, 255, 255, 0.1);
+}
+
+.pubNumber {
+  font-family: var(--font-heading);
+  font-size: 1.25rem;
+  font-weight: 700;
+  color: var(--color-gold);
+  min-width: 32px;
+  flex-shrink: 0;
+  padding-top: 2px;
+}
+
+.pubContent {
+  flex: 1;
+}
+
+.pubTitle {
+  font-family: var(--font-heading);
+  font-size: 0.95rem;
+  font-weight: 600;
+  color: white;
+  margin: 0 0 var(--space-2) 0;
+  line-height: 1.5;
+}
+
+.pubLink {
+  color: white;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+.pubLink:hover {
+  color: var(--color-gold);
+}
+
+.pubMeta {
+  font-family: var(--font-body);
+  font-size: 0.825rem;
+  color: rgba(255, 255, 255, 0.65);
+  margin: 0;
+  line-height: 1.5;
+}
+
+.publicationsSection .viewMoreContainer {
+  margin-top: var(--space-8);
+  text-align: center;
 }
 
 /* Achievements Section */

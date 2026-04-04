@@ -9,6 +9,7 @@ import { reviewJournals } from "~/data/reviews";
 import { galleryPhotos } from "~/data/gallery";
 import { GallerySection } from "~/components/gallery/gallery-section";
 import { Award, GraduationCap, BookOpen, FileText } from "lucide-react";
+import { usePublicationsTabs } from "~/hooks/use-publications-tabs";
 
 export function meta({}: Route.MetaArgs) {
   return [
@@ -18,6 +19,8 @@ export function meta({}: Route.MetaArgs) {
 }
 
 export default function Home() {
+  const { activeTab, setActiveTab, tabs, currentPublications, totalTabs } = usePublicationsTabs();
+
   return (
     <div className={styles.page}>
       <Header />
@@ -107,8 +110,35 @@ export default function Home() {
           <h2 className={styles.sectionTitleCenter}>Publications</h2>
           <div className={styles.dividerCenter}></div>
           <div className={styles.publicationsTabs}>
-            <button className={styles.tabActive}>01</button>
-            <button className={styles.tab}>02</button>
+            {Array.from({ length: totalTabs }, (_, i) => (
+              <button
+                key={i}
+                className={activeTab === i ? styles.tabActive : styles.tab}
+                onClick={() => setActiveTab(i)}
+              >
+                {String(i + 1).padStart(2, "0")}
+              </button>
+            ))}
+          </div>
+          <div className={styles.publicationsList}>
+            {currentPublications.map((pub, index) => (
+              <div key={pub.id} className={styles.publicationItem}>
+                <span className={styles.pubNumber}>{activeTab * 5 + index + 1}.</span>
+                <div className={styles.pubContent}>
+                  <p className={styles.pubTitle}>
+                    {pub.doi ? (
+                      <a href={pub.doi} target="_blank" rel="noopener noreferrer" className={styles.pubLink}>
+                        {pub.title}
+                      </a>
+                    ) : pub.title}
+                  </p>
+                  <p className={styles.pubMeta}>{pub.authors} &mdash; <em>{pub.journal}</em>, {pub.year}</p>
+                </div>
+              </div>
+            ))}
+          </div>
+          <div className={styles.viewMoreContainer}>
+            <Link to="/publications" className={styles.viewMoreBtn}>VIEW MORE</Link>
           </div>
         </div>
       </section>
