@@ -19,4 +19,9 @@ export const galleryPhotos: GalleryPhoto[] = [
   { id: 9, src: "/gallery/gallery-8.jpg", alt: "Graduation Ceremony with Student", category: "Graduation" },
   { id: 10, src: "/gallery/gallery-9.jpg", alt: "Graduation Ceremony with Students", category: "Graduation" },
   { id: 11, src: "/gallery/gallery-10.jpg", alt: "Award Ceremony Recognition", category: "Awards" },
+  { id: 12, src: "/gallery/gallery-11.jpg", alt: "Convocation Ceremony 2024", category: "Graduation" },
+  { id: 13, src: "/gallery/gallery-12.jpg", alt: "AI and Machine Learning Book Cover", category: "Publications" },
+  { id: 14, src: "/gallery/gallery-13.jpg", alt: "Data Structures and Algorithms Book Cover", category: "Publications" },
+  { id: 15, src: "/gallery/gallery-14.jpg", alt: "Graduation Day Class of 2025", category: "Graduation" },
+  { id: 16, src: "/gallery/gallery-15.jpg", alt: "With Student at Graduation Ceremony", category: "Graduation" },
 ];
