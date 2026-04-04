@@ -1,5 +1,6 @@
 import type { Route } from "./+types/home";
 import styles from "./home.module.css";
+import { Link } from "react-router";
 import { Header } from "~/components/header/header";
 import { Footer } from "~/components/footer/footer";
 import { profile } from "~/data/profile";
@@ -94,7 +95,7 @@ export default function Home() {
               <h2 className={styles.sectionTitle}>About Dr. Aparna Gullapelly</h2>
               <div className={styles.divider}></div>
               <p className={styles.aboutText}>{profile.bio}</p>
-              <button className={styles.readMoreBtn}>READ MORE ›</button>
+              <Link to="/about" className={styles.readMoreBtn}>READ MORE ›</Link>
             </div>
           </div>
         </div>
@@ -127,7 +128,7 @@ export default function Home() {
             ))}
           </div>
           <div className={styles.viewMoreContainer}>
-            <button className={styles.viewMoreBtn}>VIEW MORE</button>
+            <Link to="/awards" className={styles.viewMoreBtn}>VIEW MORE</Link>
           </div>
         </div>
       </section>
