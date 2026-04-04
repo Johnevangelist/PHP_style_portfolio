@@ -14,4 +14,9 @@ export const galleryPhotos: GalleryPhoto[] = [
   { id: 4, src: "/gallery/gallery-3.jpg", alt: "Graduation Ceremony", category: "Graduation" },
   { id: 5, src: "/gallery/gallery-4.jpg", alt: "Graduation Ceremony", category: "Graduation" },
   { id: 6, src: "/gallery/gallery-5.jpg", alt: "With Students and Colleagues", category: "Academic" },
+  { id: 7, src: "/gallery/gallery-6.jpg", alt: "Group Photo with Students and Colleagues", category: "Academic" },
+  { id: 8, src: "/gallery/gallery-7.jpg", alt: "Group Photo with Research Students", category: "Academic" },
+  { id: 9, src: "/gallery/gallery-8.jpg", alt: "Graduation Ceremony with Student", category: "Graduation" },
+  { id: 10, src: "/gallery/gallery-9.jpg", alt: "Graduation Ceremony with Students", category: "Graduation" },
+  { id: 11, src: "/gallery/gallery-10.jpg", alt: "Award Ceremony Recognition", category: "Awards" },
 ];
