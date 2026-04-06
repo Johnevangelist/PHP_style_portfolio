@@ -14,4 +14,11 @@ export const achievements: Achievement[] = [
     image: "/awards/certificate-track-chair-hitam-2026.pdf",
     date: "January 2026"
   },
+  {
+    id: "2",
+    title: "Certificate of Appreciation – GCSP Mentor Faculty",
+    description: "This certificate is awarded in recognition of outstanding contribution and dedicated mentorship. Your guidance has played a vital role in shaping students' skills and encouraging innovation. Your commitment and support have greatly contributed to the success of the program. We sincerely appreciate your efforts in inspiring and guiding young minds towards excellence. Your valuable contribution is highly acknowledged and deeply appreciated.",
+    image: "/awards/gcsp-certificate-appreciation-2025.pdf",
+    date: "2024–2025"
+  },
 ];
