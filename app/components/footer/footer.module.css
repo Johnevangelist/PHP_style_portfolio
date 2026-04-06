@@ -84,7 +84,7 @@
 }
 
 .builtBy {
-  margin-top: var(--space-2) !important;
+  display: inline;
 }
 
 .builtByLink {
