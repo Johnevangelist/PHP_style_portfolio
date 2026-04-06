@@ -21,4 +21,11 @@ export const achievements: Achievement[] = [
     image: "/awards/gcsp-certificate-appreciation-2025.pdf",
     date: "2024–2025"
   },
+  {
+    id: "3",
+    title: "Thank You Letter – Journal Manuscript Reviewer",
+    description: "This letter is a token of appreciation from the journal for reviewing a research manuscript. It acknowledges the valuable contribution made in evaluating the paper. Such recognition reflects academic involvement and expertise in the research field.",
+    image: "/awards/thank-you-letter-springer-2025.pdf",
+    date: "April 2025"
+  },
 ];
