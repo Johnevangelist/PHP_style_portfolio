@@ -45,18 +45,15 @@ export function Footer() {
 
         <div className={styles.bottom}>
           <p>
-            Dr. Aparna Gullapelly &copy; Copyright 2026. All Rights Reserved.{" "}
-            <span className={styles.builtBy}>
-              | Built by{" "}
-              <a
-                href="https://github.com/johnevangelist"
-                target="_blank"
-                rel="noopener noreferrer"
-                className={styles.builtByLink}
-              >
-                John Evangelist Mark
-              </a>
-            </span>
+            Dr. Aparna Gullapelly &copy; Copyright 2026. All Rights Reserved. Built by{" "}
+            <a
+              href="https://github.com/johnevangelist"
+              target="_blank"
+              rel="noopener noreferrer"
+              className={styles.builtByLink}
+            >
+              John Evangelist
+            </a>
           </p>
         </div>
       </div>
