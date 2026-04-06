@@ -1,0 +1,240 @@
+.page {
+  min-height: 100vh;
+  background: white;
+}
+
+.heroSection {
+  height: 300px;
+  background: url('https://images.unsplash.com/photo-1456513080510-7bf3a84b82f8?w=1600&h=300&fit=crop') center/cover;
+  position: relative;
+}
+
+.heroOverlay {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(to right, rgba(13, 59, 102, 0.9), rgba(13, 59, 102, 0.7));
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.heroTitle {
+  font-family: var(--font-heading);
+  font-size: 2.5rem;
+  font-weight: 600;
+  color: white;
+  margin: 0;
+}
+
+.contentSection {
+  padding: var(--space-9) 0;
+}
+
+.container {
+  max-width: 1000px;
+  margin: 0 auto;
+  padding: 0 var(--space-4);
+}
+
+.intro {
+  font-family: var(--font-body);
+  font-size: 1.125rem;
+  line-height: 1.7;
+  color: var(--color-neutral-10);
+  text-align: center;
+  margin-bottom: var(--space-8);
+}
+
+.sectionHeading {
+  font-family: var(--font-heading);
+  font-size: 1.5rem;
+  font-weight: 600;
+  color: var(--color-navy);
+  margin: var(--space-8) 0 var(--space-5) 0;
+  padding-bottom: var(--space-3);
+  border-bottom: 2px solid var(--color-accent-4);
+}
+
+.publicationsList {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-5);
+}
+
+.publicationCard {
+  background: white;
+  border: 1px solid var(--color-neutral-4);
+  border-radius: var(--radius-3);
+  padding: var(--space-6);
+  display: flex;
+  gap: var(--space-5);
+  transition: all 0.3s ease;
+}
+
+.publicationCard:hover {
+  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.1);
+  border-color: var(--color-accent-6);
+}
+
+.publicationNumber {
+  flex-shrink: 0;
+  width: 48px;
+  height: 48px;
+  background: var(--color-accent-9);
+  color: white;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-family: var(--font-heading);
+  font-size: 1.25rem;
+  font-weight: 600;
+}
+
+.publicationContent {
+  flex: 1;
+}
+
+.publicationHeader {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: var(--space-4);
+  margin-bottom: var(--space-3);
+}
+
+.publicationTitle {
+  font-family: var(--font-heading);
+  font-size: 1.125rem;
+  font-weight: 600;
+  color: var(--color-navy);
+  margin: 0;
+  line-height: 1.5;
+}
+
+.publicationAuthors {
+  font-family: var(--font-body);
+  font-size: 0.938rem;
+  color: var(--color-neutral-10);
+  margin: 0 0 var(--space-3) 0;
+}
+
+.publicationMeta {
+  display: flex;
+  align-items: center;
+  gap: var(--space-3);
+  flex-wrap: wrap;
+  font-family: var(--font-body);
+  font-size: 0.875rem;
+  color: var(--color-neutral-9);
+}
+
+.journal {
+  font-style: italic;
+}
+
+.doi {
+  color: var(--color-accent-9);
+  text-decoration: none;
+}
+
+.doi:hover {
+  text-decoration: underline;
+}
+
+.badge {
+  padding: var(--space-2) var(--space-4);
+  background: var(--color-success-3);
+  color: var(--color-success-11);
+  border-radius: var(--radius-2);
+  font-family: var(--font-body);
+  font-size: 0.813rem;
+  font-weight: 600;
+}
+
+/* Awards specific */
+.awardsGrid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(320px, 1fr));
+  gap: var(--space-6);
+}
+
+.awardCard {
+  background: white;
+  border: 1px solid var(--color-neutral-4);
+  border-radius: var(--radius-3);
+  overflow: hidden;
+  transition: all 0.3s ease;
+}
+
+.awardCard:hover {
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.12);
+  transform: translateY(-4px);
+}
+
+.awardCard img {
+  width: 100%;
+  height: 260px;
+  object-fit: contain;
+  background: var(--color-neutral-2);
+  padding: var(--space-3);
+}
+
+.awardIframe {
+  width: 100%;
+  height: 420px;
+  border: none;
+  display: block;
+  background: var(--color-neutral-2);
+}
+
+.awardContent {
+  padding: var(--space-6);
+  text-align: center;
+}
+
+.awardIcon {
+  color: var(--color-gold);
+  margin-bottom: var(--space-4);
+}
+
+.awardCard h3 {
+  font-family: var(--font-heading);
+  font-size: 1.125rem;
+  font-weight: 600;
+  color: var(--color-navy);
+  margin: 0 0 var(--space-3) 0;
+}
+
+.awardCard p {
+  font-family: var(--font-body);
+  font-size: 0.938rem;
+  color: var(--color-neutral-10);
+  line-height: 1.6;
+  margin: 0 0 var(--space-4) 0;
+}
+
+.awardYear {
+  display: inline-block;
+  padding: var(--space-2) var(--space-4);
+  background: var(--color-accent-2);
+  color: var(--color-accent-11);
+  border-radius: var(--radius-2);
+  font-family: var(--font-heading);
+  font-size: 0.875rem;
+  font-weight: 600;
+}
+
+@media (max-width: 968px) {
+  .heroTitle {
+    font-size: 1.75rem;
+  }
+
+  .publicationCard {
+    flex-direction: column;
+  }
+
+  .publicationNumber {
+    align-self: flex-start;
+  }
+}

@@ -1,0 +1,126 @@
+.page {
+  min-height: 100vh;
+  background: white;
+}
+
+.heroSection {
+  height: 300px;
+  background: url('https://images.unsplash.com/photo-1524178232363-1fb2b075b655?w=1600&h=300&fit=crop') center/cover;
+  position: relative;
+}
+
+.heroOverlay {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(to right, rgba(13, 59, 102, 0.9), rgba(13, 59, 102, 0.7));
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.heroTitle {
+  font-family: var(--font-heading);
+  font-size: 2.5rem;
+  font-weight: 600;
+  color: white;
+  margin: 0;
+}
+
+.contentSection {
+  padding: var(--space-9) 0;
+}
+
+.container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 var(--space-4);
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: 400px 1fr;
+  gap: var(--space-8);
+}
+
+.imageColumn {
+  position: sticky;
+  top: 100px;
+  height: fit-content;
+}
+
+.profileImage {
+  width: 100%;
+  border-radius: var(--radius-3);
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.1);
+}
+
+.textColumn {
+  padding: var(--space-2);
+}
+
+.title {
+  font-family: var(--font-heading);
+  font-size: 2rem;
+  font-weight: 600;
+  color: var(--color-navy);
+  margin: 0 0 var(--space-3) 0;
+}
+
+.subtitle {
+  font-family: var(--font-heading);
+  font-size: 1.5rem;
+  font-weight: 600;
+  color: var(--color-navy);
+  margin: var(--space-7) 0 var(--space-4) 0;
+}
+
+.divider {
+  width: 60px;
+  height: 3px;
+  background: var(--color-gold);
+  margin-bottom: var(--space-6);
+}
+
+.text {
+  font-family: var(--font-body);
+  font-size: 1rem;
+  line-height: 1.8;
+  color: var(--color-neutral-11);
+  margin-bottom: var(--space-5);
+  white-space: pre-line;
+}
+
+.rolesList {
+  list-style: none;
+  padding: 0;
+  margin: 0 0 var(--space-5) 0;
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-3);
+}
+
+.rolesList li {
+  font-family: var(--font-body);
+  font-size: 1rem;
+  color: var(--color-neutral-11);
+  padding: var(--space-2) var(--space-4);
+  background: var(--color-accent-2);
+  border-left: 3px solid var(--color-accent-9);
+  border-radius: var(--radius-2);
+}
+
+@media (max-width: 968px) {
+  .heroTitle {
+    font-size: 1.75rem;
+    padding: 0 var(--space-4);
+    text-align: center;
+  }
+
+  .grid {
+    grid-template-columns: 1fr;
+  }
+
+  .imageColumn {
+    position: static;
+  }
+}
