@@ -35,4 +35,18 @@ export const achievements: Achievement[] = [
     image: "/awards/crc-press-reviewer-certificate-2025.pdf",
     date: "May 2025"
   },
+  {
+    id: "5",
+    title: "Editorial Board Member – VINSA Publishing",
+    description: "Welcomed as an Editor in the Editorial Board Team of VINSA Publishing. This recognition highlights expertise in the academic domain and invites active participation in shaping quality publications. VINSA Publishing is dedicated to 'Making Authors Happy' through a collaborative and supportive editorial process.",
+    image: "/awards/vinsa-publishing-editorial-board-2026.png",
+    date: "2026"
+  },
+  {
+    id: "6",
+    title: "IUCEE International Engineering Educator Certification",
+    description: "Awarded a Certificate of Completion by the IUCEE (Indo Universal Collaboration for Engineering Education) Foundation and IGIP (International Society for Engineering Education, Austria) upon successful completion of the IUCEE International Engineering Educator Certification Program, Fall 2023, at HITAM. Signed by Dr. Veena Kumar and Dr. Krishna Vedula.",
+    image: "/awards/iucee-engineering-educator-certificate-2023.png",
+    date: "Fall 2023"
+  },
 ];
