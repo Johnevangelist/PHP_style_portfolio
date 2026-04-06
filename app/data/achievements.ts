@@ -28,4 +28,11 @@ export const achievements: Achievement[] = [
     image: "/awards/thank-you-letter-springer-2025.pdf",
     date: "April 2025"
   },
+  {
+    id: "4",
+    title: "Certificate of Appreciation – CRC Press Book Reviewer",
+    description: "Awarded a Certificate of Appreciation by Routledge / CRC Press (Taylor & Francis Group) for participating as a Reviewer in the edited book 'Intelligent Mobile and IoT Ecosystems – Bridging Cloud, Fog, Edge, and AI'. This recognition reflects academic expertise and contribution to the advancement of research in intelligent systems and IoT.",
+    image: "/awards/crc-press-reviewer-certificate-2025.pdf",
+    date: "May 2025"
+  },
 ];
