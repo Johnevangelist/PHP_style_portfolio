@@ -180,6 +180,14 @@
   padding: var(--space-3);
 }
 
+.awardIframe {
+  width: 100%;
+  height: 420px;
+  border: none;
+  display: block;
+  background: var(--color-neutral-2);
+}
+
 .awardContent {
   padding: var(--space-6);
   text-align: center;

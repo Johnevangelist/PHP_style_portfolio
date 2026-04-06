@@ -28,7 +28,15 @@ export default function Awards() {
           <div className={styles.awardsGrid}>
             {achievements.map((achievement) => (
               <div key={achievement.id} className={styles.awardCard}>
-                <img src={achievement.image} alt={achievement.title} />
+                {achievement.image.endsWith(".pdf") ? (
+                  <iframe
+                    src={achievement.image}
+                    title={achievement.title}
+                    className={styles.awardIframe}
+                  />
+                ) : (
+                  <img src={achievement.image} alt={achievement.title} />
+                )}
                 <div className={styles.awardContent}>
                   <Award className={styles.awardIcon} size={32} />
                   <h3>{achievement.title}</h3>
